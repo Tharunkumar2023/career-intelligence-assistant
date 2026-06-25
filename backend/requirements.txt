@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pdfplumber
+sentence-transformers
+chromadb
+numpy
+pydantic
+python-multipart
+pytest
+loguru
